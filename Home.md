@@ -1,10 +1,10 @@
 # CS245 Shape3D Project
 ## Things to always keep in mind: 
-### Always push to your own branch when commiting
-<p>$git push origin "your name"</p>
 <p><strong>--Make sure you are up-to-date with the dev code with--</strong></p>
 <p>$git status</p>
 <p>$git pull origin dev</p>
+<p><strong>--Always push to your own branch when commiting--</strong></p>
+<p>$git push origin "your name"</p>
 
 ### How to make a pull request:
 <p>$git status</p>
